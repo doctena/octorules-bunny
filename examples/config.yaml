@@ -6,7 +6,7 @@
 #
 # Install:  pip install octorules-bunny
 #
-# Provider docs: https://github.com/doctena-org/octorules-bunny
+# Provider docs: https://github.com/doctena/octorules-bunny
 
 providers:
   bunny:

@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/doctena-org/octorules-bunny"
-Repository = "https://github.com/doctena-org/octorules-bunny"
-Issues = "https://github.com/doctena-org/octorules-bunny/issues"
+Homepage = "https://github.com/doctena/octorules-bunny"
+Repository = "https://github.com/doctena/octorules-bunny"
+Issues = "https://github.com/doctena/octorules-bunny/issues"
 
 [project.entry-points."octorules.providers"]
 bunny = "octorules_bunny:BunnyShieldProvider"
